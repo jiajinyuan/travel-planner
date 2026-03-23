@@ -1,0 +1,11 @@
+:root {
+  --color-primary:        #0F2B5B;
+  --color-primary-light:  #1A3F7A;
+  --color-gold:           #C9A55A;
+  --color-gold-light:     #E8C97A;
+  --color-bg:             #F7F8FA;
+  --color-surface:        #FFFFFF;
+  --color-border:         #E4E7ED;
+  --color-text-primary:   #1A1A2E;
+  --color-text-secondary: #6B7280;
+}
